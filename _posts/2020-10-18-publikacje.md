@@ -21,6 +21,8 @@ W trakcie mojej pracy stworzyłem szereg publikacji.
 
 # Publikacje internetowe
 
+-- M.Widera: RetractorDB: A Deterministic Edge Signal Processing Engine Based on Rational Beatty Sequences and Fraenkel's Partition, 2026 [arXiv](https://arxiv.org/abs/2607.07730)
+
 -- Raport z Ewaluacji Intel Joule 570x
 [element14](https://www.element14.com/community/roadTestReviews/2429/l/intel-joule-570x-developer-kit-review)
 
@@ -36,25 +38,25 @@ W trakcie mojej pracy stworzyłem szereg publikacji.
 
 -- M.Widera: Zastosowanie strumieniowego systemu zarządzania danymi w realizacji zadania przetwarzania sygnałów, Studia Informatica, 2009, Vol. 30, Nr. 2A (83), pages 131-139 [pdf](https://www.academia.edu/3008216/Widera_Zastosowanie_strumieniowego_systemu_zarz%C4%85dzania_danymi_w_realizacji_zadania_przetwarzania_sygna%C5%82%C3%B3w)
 
--- M.Widera: Deterministyczna metoda przetwarzania ciagow danych, XXI Autumn Meeting of Polish Information Processing Society, Conf.Proc. pages 243-254 [pdf](https://www.academia.edu/3008218/Deterministyczna_metoda_przetwarzania_ci%C4%85g%C3%B3w_danych)
+-- M.Widera: Deterministyczna metoda przetwarzania ciągów danych, XXI Autumn Meeting of Polish Information Processing Society, Conf.Proc. pages 243-254 [pdf](https://www.academia.edu/3008218/Deterministyczna_metoda_przetwarzania_ci%C4%85g%C3%B3w_danych)
 
 -- M.Widera: Deterministic method of data sequence processing, Annales UMCS Sectio AI Informatica, Vol. IV, 2006, pages 314-331 [pdf](https://www.academia.edu/1840564/Deterministic_method_of_data_sequence_processing)
 
--- M.Widera, A.Domanski, P.Delijewski: Zastosowanie metody pomiaru czasu realizacji zapytan w analizie systemu zarzadzania danymi, Bezpieczeństwo, wybrane technologie i zastosowania (Vol. 2) -> Wydajność i bezpieczeństwo baz danych , 2007, pages 381-389 [pdf](https://www.academia.edu/3008222/Zastosowanie_metody_pomiaru_czasu_w_realizacji_zapyta%C5%84_w_analizie_systemu_zarz%C4%85dzania_danymi)
+-- M.Widera, A.Domanski, P.Delijewski: Zastosowanie metody pomiaru czasu realizacji zapytań w analizie systemu zarządzania danymi, Bezpieczeństwo, wybrane technologie i zastosowania (Vol. 2) -> Wydajność i bezpieczeństwo baz danych , 2007, pages 381-389 [pdf](https://www.academia.edu/3008222/Zastosowanie_metody_pomiaru_czasu_w_realizacji_zapyta%C5%84_w_analizie_systemu_zarz%C4%85dzania_danymi)
 
--- M.Widera, S.Kozielski: Strumieniowe systemy zarzadzania danymi przeglad rozwiazan, Bazy Danych Modele, metody formalne, bezpieczenstwo, WKiL 2005, pages 257-266 [pdf](https://www.academia.edu/3008213/Strumieniowe_systemy_zarzadzania_danymi_przeglad_rozwiazan_Bazy_Danych_Modele_metody_formalne_bezpieczenstwo)
+-- M.Widera, S.Kozielski: Strumieniowe systemy zarządzania danymi przegląd rozwiązań, Bazy Danych Modele, metody formalne, bezpieczeństwo, WKiL 2005, pages 257-266 [pdf](https://www.academia.edu/3008213/Strumieniowe_systemy_zarzadzania_danymi_przeglad_rozwiazan_Bazy_Danych_Modele_metody_formalne_bezpieczenstwo)
 
--- M.Widera, S.Kozielski: Metody przetwarzania w strumieniowych systemach zarzadzania danymi, Bazy Danych Modele, metody formalne, bezpieczenstwo, WKiL 2005, pages 267-276 [pdf](https://www.academia.edu/3008217/Metody_przetwarzania_w_strumieniowych_systemach_zarzadzania_danymi_Bazy_Danych_Modele_metody_formalne_bezpieczenstwo)
+-- M.Widera, S.Kozielski: Metody przetwarzania w strumieniowych systemach zarządzania danymi, Bazy Danych Modele, metody formalne, bezpieczeństwo, WKiL 2005, pages 267-276 [pdf](https://www.academia.edu/3008217/Metody_przetwarzania_w_strumieniowych_systemach_zarzadzania_danymi_Bazy_Danych_Modele_metody_formalne_bezpieczenstwo)
 
--- M.Widera, A.Domanski, P.Kasprzyk: Analiza zastosowania baz danych w zadaniu przetwarzania sygnalow biomedycznych, Bazy danych Modele, technologie, narzędzia - Analiza danych i wybrane zastosowania, WKiL 2005, pages 371-378 
+-- M.Widera, A.Domanski, P.Kasprzyk: Analiza zastosowania baz danych w zadaniu przetwarzania sygnałów biomedycznych, Bazy danych Modele, technologie, narzędzia - Analiza danych i wybrane zastosowania, WKiL 2005, pages 371-378 
 
 -- M.Widera, J.Wrobel, A.Owczarek, A.Matonia, M.Jezewski: Data Management System for Computer Aided Biophysical Monitoring, 27th Annual International Conference of the IEEE EMBS'05, Shanghai, IX 2005, 1648, 1832, pages 4712-4715 [src](https://www.academia.edu/2174229/Data_management_system_for_computer_aided_biophysical_monitoring)
 
--- M.Widera, J. Jezewski, J.Wrobel, K.Horoba, A.Gacek: Zarzadzanie danymi w systemach monitorowania sygnalow biomedycznych, Proc. XIV KBIB 2005 , Biocybernetyka i Inzynieria Biomedyczna, pages 479-486
+-- M.Widera, J. Jezewski, J.Wrobel, K.Horoba, A.Gacek: Zarządzanie danymi w systemach monitorowania sygnałów biomedycznych, Proc. XIV KBIB 2005 , Biocybernetyka i Inżynieria Biomedyczna, pages 479-486
 
--- J.Domanska, A.Domanski, P.Kasprzyk, M.Widera, A.Widera: Analiza systemu rejestrujacego sygnaly biomedyczne, Systemy Czasu Rzeczywistego - kierunki badan i rozwoju, WKiL 2005, pages 159-166
+-- J.Domanska, A.Domanski, P.Kasprzyk, M.Widera, A.Widera: Analiza systemu rejestrującego sygnały biomedyczne, Systemy Czasu Rzeczywistego - kierunki badań i rozwoju, WKiL 2005, pages 159-166
 
--- L.Drewniok, M.Widera, J. Galecka, T.Konopka: Analiza metod wspomagania procesora wbudowanego w strukutrach FPGA, Systemy Czasu Rzeczywistego - projektowanie i aplikacje, WKiL 2005, pages 205-214
+-- L.Drewniok, M.Widera, J. Galecka, T.Konopka: Analiza metod wspomagania procesora wbudowanego w strukturach FPGA, Systemy Czasu Rzeczywistego - projektowanie i aplikacje, WKiL 2005, pages 205-214
 
 -- M.Widera, A.Matonia, J.Wrobel, J.Jezewski, K.Horoba, T.Kupka: Neonatal surveillance system based on data stream technology, Journal of Medical Informatics & Technologies JMIT, Vol.9, Oct. 2005, pages 93-106 [pdf](https://www.academia.edu/2174252/Neonatal_surveillance_system_based_on_data_stream_technology)
 
@@ -64,11 +66,11 @@ W trakcie mojej pracy stworzyłem szereg publikacji.
 
 -- M.Widera, J.Wrobel, A.Widera, A.Matonia: A Method of the ensuring data integrity in the data stream management system, Journal of Medical Informatics & Technologies Vol. 8 October 2004 ISSN 1642-6037, 2004, pages 141-148 [pdf](https://www.academia.edu/1840562/A_Method_of_the_ensuring_data_integrity_in_the_data_stream_management_system)
 
--- M.Widera, J.Wrobel, K.Horoba, J.Jezewski, T.Kupka, A.Widera: Filtracja zaklocen w strumieniowym systemie przetwarzania sygnalow, Wspolczesne problemy sieci komputerowych - Nowe Technologie, WNT 2004, pages 367-377
+-- M.Widera, J.Wrobel, K.Horoba, J.Jezewski, T.Kupka, A.Widera: Filtracja zakłóceń w strumieniowym systemie przetwarzania sygnałów, Współczesne problemy sieci komputerowych - Nowe Technologie, WNT 2004, pages 367-377
 
--- M.Widera, J.Wrobel, A.Widera, A.Gacek: System zarzadzania danymi dla potrzeb medycznych systemow monitorujacych, Wspolczesne Problemy Systemow Czasu Rzeczywistego, WNT 2004, pages 448-458
+-- M.Widera, J.Wrobel, A.Widera, A.Gacek: System zarządzania danymi dla potrzeb medycznych systemów monitorujących, Współczesne Problemy Systemów Czasu Rzeczywistego, WNT 2004, pages 448-458
 
--- M.Widera, R.Winiarczyk, J.Jezewski, A.Gacek, J.Wrobel, K.Horoba: Strumienie danych w systemie monitorowania, analizy i klasyfikacji sygnalow biomedycznych, STUDIA INFORMATICA, Vol.24, nr 3, 2003, pages 35-45 [src](https://www.iitis.pl/pl/content/strumienie-danych-w-systemie-monitorowania-analizy-i-klasyfikacji-sygnalow-biomedycznych)
+-- M.Widera, R.Winiarczyk, J.Jezewski, A.Gacek, J.Wrobel, K.Horoba: Strumienie danych w systemie monitorowania, analizy i klasyfikacji sygnałów biomedycznych, STUDIA INFORMATICA, Vol.24, nr 3, 2003, pages 35-45 [src](https://www.iitis.pl/pl/content/strumienie-danych-w-systemie-monitorowania-analizy-i-klasyfikacji-sygnalow-biomedycznych)
 
 -- M.Widera, J.Jezewski, R.Winiarczyk, J.Wrobel, K.Horoba ,A.Gacek : Data stream processing in fetal monitoring system: I. Algebra and query language, Journal of Medical Informatics & Technologies Vol. 5, ISSN 1642-6037, 2003 pages 83-90 [pdf](https://www.academia.edu/1840560/Data_stream_processing_in_fetal_monitoring_system_I_Algebra_and_query_language)
 
@@ -76,6 +78,6 @@ W trakcie mojej pracy stworzyłem szereg publikacji.
 
 # Lista książek:
 
--- Wyklady z podstaw informatyki prof. Stefana Wegrzyna Skr. nr 2192, ISSN 0434-0825 [bibloteka PolŚl](https://integro.bg.polsl.pl/site/recorddetail/0171900161640)
+-- Wykłady z podstaw informatyki prof. Stefana Węgrzyna Skr. nr 2192, ISSN 0434-0825 [biblioteka PolŚl](https://integro.bg.polsl.pl/site/recorddetail/0171900161640)
 
--- Oracle Form Builder - wyd. Helion, 2001 ISBN: 83-7197-346-2, pages: 312 [helion](https://helion.pl/ksiazki/oracle-form-builder-michal-widera,oracfb.htm) - (Moja opinia na temat niektórych recenzji: Zgadzam się że to co napisałem nie jest najlepsze, ale wtedy miałem taką wiedzę - teraz już bym tego nie napisał w ten sposób, lub wcale)
+-- Oracle Form Builder - wyd. Helion, 2001 ISBN: 83-7197-346-2, pages: 312 [helion](https://helion.pl/ksiazki/oracle-form-builder-michal-widera,oracfb.htm) - (Moja opinia na temat niektórych recenzji: Zgadzam się, że to, co napisałem, nie jest najlepsze, ale wtedy miałem taką wiedzę - teraz już bym tego nie napisał w ten sposób, lub wcale)

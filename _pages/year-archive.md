@@ -1,5 +1,5 @@
 ---
-title: "Artykuły posortowane po latach"
+title: "Artykuły według lat"
 permalink: /posts/
 layout: posts
 author_profile: true

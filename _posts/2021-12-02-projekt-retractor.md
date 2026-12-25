@@ -19,12 +19,12 @@ Celem projektu jest stworzenie narzędzia dostarczającego szybki i efektywny sp
 
 # Znak towarowy R.332224
 
-Projekt rozpowszechniany jest na licencji MIT. Oznacza to, że jest dostępny w postaci źródłowej i możliwej do implementacji w strukturach korporacyjnych. Nazwę projektu zabezpieczyłem na 10 lat przez zastrzeżenie [znaku towarowego](https://ewyszukiwarka.pue.uprp.gov.pl/search/pwp-details/Z.509860?lng=pl)  na ternie RP. Znak towarowy został zastrzeżony w celach defensywnych — mając nadzieję na rozwój tego narzędzia pod daną nazwą w najbliższej przyszłości.
+Projekt rozpowszechniany jest na licencji MIT. Oznacza to, że jest dostępny w postaci źródłowej i możliwej do implementacji w strukturach korporacyjnych. Nazwę projektu zabezpieczyłem na 10 lat przez zastrzeżenie [znaku towarowego](https://ewyszukiwarka.pue.uprp.gov.pl/search/pwp-details/Z.509860?lng=pl) na terenie RP. Znak towarowy został zastrzeżony w celach defensywnych — mając nadzieję na rozwój tego narzędzia pod daną nazwą w najbliższej przyszłości.
 
 # Referencje w czasopismach
 
 -- Magazyn Programista sierpień/wrzesień 2020. Retractor DB - separator serii czasowych, 2020, vol 92, sierpień/wrzesień 2020, pages 14-20 [info](https://programistamag.pl/programista-5-2020-92/)
 
--- [więcej](https://widera.com.pl/blog/publikacje/)
+-- [więcej](/blog/2020/10/18/publikacje.html)
 
-[^1]: Regularna Seria Czasowa - to seria czasowa w której poszczególne pomiary są realizowane w równych odstępach czasu. Tą definicję próbuję poszerzyć o takie serie czasowe, których wartość czasu można opisać wzorem.
+[^1]: Regularna Seria Czasowa - to seria czasowa, w której poszczególne pomiary są realizowane w równych odstępach czasu. Tę definicję próbuję poszerzyć o takie serie czasowe, których wartość czasu można opisać wzorem.

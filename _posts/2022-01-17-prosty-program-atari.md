@@ -1,8 +1,6 @@
 ---
 title: "Prosty program na Atari"
 excerpt_separator: "<!--more-->"
-toc: true
-toc_label: "Napis - Muro"
 categories:
   - Blog
 tags:
@@ -36,7 +34,7 @@ tags:
 ![Wykonanie programu na Atari](/assets/images/atari-simple-prog.jpg)
 
 W moich publikacjach można znaleźć edytor duszków.
-Przepisanie tego programu może być udtrudnione.
+Przepisanie tego programu może być utrudnione.
 Tutaj przepisany program:
 
 ~~~
@@ -76,5 +74,5 @@ Tutaj przepisany program:
 
 ![Wykonanie programu na Atari](/assets/images/atari-ghost-editor.jpg)
 
-Jak mimo wszystko ktoś chce tworzyć dane dla sprite sugeruję użyć czegoś bardziej użytecznego. 
-Takie coś [SprEd](https://bocianu.gitlab.io/spred/) z pewnością będzię pomocne.
+Jeśli mimo wszystko ktoś chce tworzyć dane dla sprite’ów, sugeruję użyć czegoś bardziej użytecznego. 
+Takie coś [SprEd](https://bocianu.gitlab.io/spred/) z pewnością będzie pomocne.
