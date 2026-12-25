@@ -1,0 +1,252 @@
+# Lista publikacji (PL i EN). Nowa praca: dopisz ją na górze "papers".
+# title_en: tłumaczenie polskiego tytułu; top: kolejność w "Na początek".
+papers:
+  - year: 2026
+    authors: "M. Widera"
+    title: "RetractorDB: A Deterministic Edge Signal Processing Engine Based on Rational Beatty Sequences and Fraenkel's Partition"
+    venue: "arXiv:2607.07730"
+    top: 1
+    links:
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2607.07730"
+  - year: 2020
+    authors: "M. Widera"
+    title: "Retractor DB - separator serii czasowych"
+    title_en: "Retractor DB - a time series separator"
+    venue: "Magazyn Programista, vol. 92, sierpień/wrzesień 2020"
+    venue_en: "Programista magazine, vol. 92, August/September 2020"
+    pages: "14-20"
+    links:
+      - label: "Info"
+        url: "https://programistamag.pl/programista-5-2020-92/"
+      - label: "E-book"
+        url: "https://ebookpoint.pl/ksiazki/programista-nr-92-hartowanie-kodu-programista-magazyn,e_37i6.htm"
+  - year: 2013
+    authors: "M. Widera"
+    title: "Protokół komunikacyjny strumieniowego systemu zarządzania danymi"
+    title_en: "Communication protocol of a data stream management system"
+    venue: "Studia Informatica, vol. 34, nr 2A(111)"
+    pages: "112-122"
+    links: []
+  - year: 2012
+    authors: "M. Widera"
+    title: "Implementacja zapytań ciągłych w strumieniowym systemie zarządzania danymi dla potrzeb przetwarzania sygnałów"
+    title_en: "Implementation of continuous queries in a data stream management system for signal processing"
+    venue: "Studia Informatica, vol. 33, nr 2A(105)"
+    pages: "169-179"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/3008215/Implementacja_zapyta%C5%84_ci%C4%85g%C5%82ych_w_strumieniowym_systemie_zarz%C4%85dzania_danymi_dla_potrzeb_przetwarzania_sygna%C5%82%C3%B3w"
+  - year: 2011
+    authors: "M. Widera"
+    title: "Integracja strumieniowego i relacyjnego systemu zarządzania danymi"
+    title_en: "Integration of a stream and a relational data management system"
+    venue: "Studia Informatica, vol. 32, nr 2A(96)"
+    pages: "89-102"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/2658068/Integracja_strumieniowego_i_relacyjnego_systemu_zarz%C4%85dzania_danymi"
+  - year: 2010
+    authors: "M. Widera"
+    title: "Sprzętowe wspomaganie przetwarzania strumieni danych w strumieniowym systemie zarządzania danymi"
+    title_en: "Hardware support for data stream processing in a data stream management system"
+    venue: "Studia Informatica, vol. 31, nr 2A(89)"
+    pages: "531-540"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/3008214/Widera_Sprz%C4%99towe_wspomaganie_przetwarzania_strumieni_danych_w_strumieniowym_systemie_zarz%C4%85dzania_danymi"
+  - year: 2009
+    authors: "M. Widera"
+    title: "Zastosowanie strumieniowego systemu zarządzania danymi w realizacji zadania przetwarzania sygnałów"
+    title_en: "Application of a data stream management system to a signal processing task"
+    venue: "Studia Informatica, vol. 30, nr 2A(83)"
+    pages: "131-139"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/3008216/Widera_Zastosowanie_strumieniowego_systemu_zarz%C4%85dzania_danymi_w_realizacji_zadania_przetwarzania_sygna%C5%82%C3%B3w"
+  - year: 2007
+    authors: "M. Widera, A. Domanski, P. Delijewski"
+    title: "Zastosowanie metody pomiaru czasu realizacji zapytań w analizie systemu zarządzania danymi"
+    title_en: "Application of query execution time measurement to the analysis of a data management system"
+    venue: "Bezpieczeństwo, wybrane technologie i zastosowania (vol. 2): Wydajność i bezpieczeństwo baz danych"
+    pages: "381-389"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/3008222/Zastosowanie_metody_pomiaru_czasu_w_realizacji_zapyta%C5%84_w_analizie_systemu_zarz%C4%85dzania_danymi"
+  - year: 2006
+    authors: "M. Widera"
+    title: "Deterministic method of data sequence processing"
+    venue: "Annales UMCS, Sectio AI Informatica, vol. IV"
+    pages: "314-331"
+    top: 2
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/1840564/Deterministic_method_of_data_sequence_processing"
+      - label: "arXiv"
+        url: "https://arxiv.org/abs/2607.10444"
+  - year: 2005
+    authors: "M. Widera"
+    title: "Deterministyczna metoda przetwarzania ciągów danych"
+    title_en: "Deterministic method of data sequence processing"
+    venue: "XXI Autumn Meeting of Polish Information Processing Society, Conference Proceedings"
+    pages: "243-254"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/3008218/Deterministyczna_metoda_przetwarzania_ci%C4%85g%C3%B3w_danych"
+  - year: 2005
+    authors: "M. Widera, S. Kozielski"
+    title: "Strumieniowe systemy zarządzania danymi: przegląd rozwiązań"
+    title_en: "Data stream management systems: a review of solutions"
+    venue: "Bazy Danych: Modele, metody formalne, bezpieczeństwo, WKiŁ"
+    pages: "257-266"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/3008213/Strumieniowe_systemy_zarzadzania_danymi_przeglad_rozwiazan_Bazy_Danych_Modele_metody_formalne_bezpieczenstwo"
+  - year: 2005
+    authors: "M. Widera, S. Kozielski"
+    title: "Metody przetwarzania w strumieniowych systemach zarządzania danymi"
+    title_en: "Processing methods in data stream management systems"
+    venue: "Bazy Danych: Modele, metody formalne, bezpieczeństwo, WKiŁ"
+    pages: "267-276"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/3008217/Metody_przetwarzania_w_strumieniowych_systemach_zarzadzania_danymi_Bazy_Danych_Modele_metody_formalne_bezpieczenstwo"
+  - year: 2005
+    authors: "M. Widera, A. Domanski, P. Kasprzyk"
+    title: "Analiza zastosowania baz danych w zadaniu przetwarzania sygnałów biomedycznych"
+    title_en: "Analysis of the use of databases in biomedical signal processing"
+    venue: "Bazy Danych: Modele, technologie, narzędzia. Analiza danych i wybrane zastosowania, WKiŁ"
+    pages: "371-378"
+    links: []
+  - year: 2005
+    authors: "M. Widera, J. Wrobel, A. Owczarek, A. Matonia, M. Jezewski"
+    title: "Data Management System for Computer Aided Biophysical Monitoring"
+    venue: "27th Annual International Conference of the IEEE EMBS'05, Shanghai"
+    pages: "4712-4715"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/2174229/Data_management_system_for_computer_aided_biophysical_monitoring"
+  - year: 2005
+    authors: "M. Widera, J. Jezewski, J. Wrobel, K. Horoba, A. Gacek"
+    title: "Zarządzanie danymi w systemach monitorowania sygnałów biomedycznych"
+    title_en: "Data management in biomedical signal monitoring systems"
+    venue: "Proc. XIV KBIB 2005, Biocybernetyka i Inżynieria Biomedyczna"
+    pages: "479-486"
+    links: []
+  - year: 2005
+    authors: "J. Domanska, A. Domanski, P. Kasprzyk, M. Widera, A. Widera"
+    title: "Analiza systemu rejestrującego sygnały biomedyczne"
+    title_en: "Analysis of a system recording biomedical signals"
+    venue: "Systemy Czasu Rzeczywistego - kierunki badań i rozwoju, WKiŁ"
+    pages: "159-166"
+    links: []
+  - year: 2005
+    authors: "L. Drewniok, M. Widera, J. Galecka, T. Konopka"
+    title: "Analiza metod wspomagania procesora wbudowanego w strukturach FPGA"
+    title_en: "Analysis of methods of supporting an embedded processor in FPGA structures"
+    venue: "Systemy Czasu Rzeczywistego - projektowanie i aplikacje, WKiŁ"
+    pages: "205-214"
+    links: []
+  - year: 2005
+    authors: "M. Widera, A. Matonia, J. Wrobel, J. Jezewski, K. Horoba, T. Kupka"
+    title: "Neonatal surveillance system based on data stream technology"
+    venue: "Journal of Medical Informatics & Technologies, vol. 9"
+    pages: "93-106"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/2174252/Neonatal_surveillance_system_based_on_data_stream_technology"
+  - year: 2005
+    authors: "M. Widera, J. Wrobel, A. Matonia, M. Jezewski, K. Horoba, T. Kupka"
+    title: "Indexing biomedical streams in data management system"
+    venue: "Journal of Medical Informatics & Technologies, vol. 9"
+    pages: "107-112"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/2174250/Indexing_Biomedical_Streams_In_Data_Management_System"
+  - year: 2004
+    authors: "J. Wrobel, M. Widera, K. Horoba, J. Jezewski, R. Winiarczyk"
+    title: "Declarative algebra and continuous query language for biomedical stream processing in fetal monitoring system"
+    venue: "26th International Conference of IEEE Engineering in Medicine and Biology Society"
+    pages: "3175-3178"
+    top: 3
+    links:
+      - label: "IEEE"
+        url: "https://ieeexplore.ieee.org/document/1403895"
+  - year: 2004
+    authors: "M. Widera, J. Wrobel, A. Widera, A. Matonia"
+    title: "A Method of the ensuring data integrity in the data stream management system"
+    venue: "Journal of Medical Informatics & Technologies, vol. 8, ISSN 1642-6037"
+    pages: "141-148"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/1840562/A_Method_of_the_ensuring_data_integrity_in_the_data_stream_management_system"
+  - year: 2004
+    authors: "M. Widera, J. Wrobel, K. Horoba, J. Jezewski, T. Kupka, A. Widera"
+    title: "Filtracja zakłóceń w strumieniowym systemie przetwarzania sygnałów"
+    title_en: "Noise filtering in a stream signal processing system"
+    venue: "Współczesne problemy sieci komputerowych - Nowe Technologie, WNT"
+    pages: "367-377"
+    links: []
+  - year: 2004
+    authors: "M. Widera, J. Wrobel, A. Widera, A. Gacek"
+    title: "System zarządzania danymi dla potrzeb medycznych systemów monitorujących"
+    title_en: "Data management system for medical monitoring systems"
+    venue: "Współczesne Problemy Systemów Czasu Rzeczywistego, WNT"
+    pages: "448-458"
+    links: []
+  - year: 2003
+    authors: "M. Widera, R. Winiarczyk, J. Jezewski, A. Gacek, J. Wrobel, K. Horoba"
+    title: "Strumienie danych w systemie monitorowania, analizy i klasyfikacji sygnałów biomedycznych"
+    title_en: "Data streams in a system for monitoring, analysing and classifying biomedical signals"
+    venue: "Studia Informatica, vol. 24, nr 3"
+    pages: "35-45"
+    links:
+      - label: "IITiS"
+        url: "https://www.iitis.pl/pl/content/strumienie-danych-w-systemie-monitorowania-analizy-i-klasyfikacji-sygnalow-biomedycznych"
+  - year: 2003
+    authors: "M. Widera, J. Jezewski, R. Winiarczyk, J. Wrobel, K. Horoba, A. Gacek"
+    title: "Data stream processing in fetal monitoring system: I. Algebra and query language"
+    venue: "Journal of Medical Informatics & Technologies, vol. 5, ISSN 1642-6037"
+    pages: "83-90"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/1840560/Data_stream_processing_in_fetal_monitoring_system_I_Algebra_and_query_language"
+  - year: 2003
+    authors: "J. Jezewski, M. Widera, R. Winiarczyk, A. Matonia, T. Kupka, A. Gacek"
+    title: "Data stream processing in fetal monitoring system: II. Application to signal processing"
+    venue: "Journal of Medical Informatics & Technologies, vol. 6, ISSN 1642-6037"
+    pages: "35-42"
+    links:
+      - label: "PDF"
+        url: "https://www.academia.edu/4609273/DATA_STREAM_PROCESSING_IN_FETAL_MONITORING_SYSTEM_II_APPLICATION_TO_SIGNAL_PROCESSING"
+  - year: 1990
+    authors: "M. Widera, A. Hetmanski"
+    title: "Mini Edytor Duszków"
+    title_en: "Mini Sprite Editor"
+    venue: "Bajtek, nr 9-10/90 (55-56)"
+    pages: "12"
+    links:
+      - label: "Skan"
+        url: "https://archive.org/details/bajtek19900910/page/n11/mode/2up"
+
+other:
+  - title: "Oracle Form Builder"
+    venue: "Helion, 2001, ISBN 83-7197-346-2, 312 s."
+    venue_en: "Helion, 2001, ISBN 83-7197-346-2, 312 pp."
+    note: "Moja opinia na temat niektórych recenzji: zgadzam się, że to, co napisałem, nie jest najlepsze, ale wtedy miałem taką wiedzę - teraz już bym tego nie napisał w ten sposób, lub wcale."
+    note_en: "My view on some of the reviews: I agree that what I wrote is not the best, but that was the knowledge I had at the time - today I would not write it that way, or at all."
+    links:
+      - label: "Helion"
+        url: "https://helion.pl/ksiazki/oracle-form-builder-michal-widera,oracfb.htm"
+  - title: "Wykłady z podstaw informatyki prof. Stefana Węgrzyna"
+    title_en: "Lectures on the fundamentals of computer science by Prof. Stefan Węgrzyn"
+    venue: "Skr. nr 2192, ISSN 0434-0825"
+    links:
+      - label: "Biblioteka PolŚl"
+        url: "https://integro.bg.polsl.pl/site/recorddetail/0171900161640"
+  - title: "Raport z ewaluacji Intel Joule 570x"
+    title_en: "Intel Joule 570x evaluation report"
+    venue: "element14"
+    links:
+      - label: "element14"
+        url: "https://www.element14.com/community/roadTestReviews/2429/l/intel-joule-570x-developer-kit-review"

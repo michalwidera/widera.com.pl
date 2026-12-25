@@ -1,0 +1,13 @@
+---
+title: "Atari"
+layout: archive
+author_profile: true
+permalink: /en/atari/
+---
+
+<p>In the distant past, under the name <a href="/en/about/#muro">Muro</a> (ムロ), I wrote software for the 8-bit Atari computer. My demos are listed on <a href="https://demozoo.org/sceners/49672/">Demozoo</a>.</p>
+
+{% assign docs = site.en_posts | where_exp: "d", "d.tags contains 'atari'" | sort: "date" | reverse %}
+<div class="entries-list">
+  {% for post in docs %}{% include archive-single.html locale=page.locale type="list" %}{% endfor %}
+</div>

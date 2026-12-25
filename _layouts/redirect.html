@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>{{ site.title }}</title>
+    <link rel="canonical" href="{{ page.redirect_target | absolute_url }}">
+    <meta name="robots" content="noindex">
+    <meta http-equiv="refresh" content="0; url={{ page.redirect_target | relative_url }}">
+  </head>
+  <body><a href="{{ page.redirect_target | relative_url }}">{{ page.redirect_target | absolute_url }}</a></body>
+</html>

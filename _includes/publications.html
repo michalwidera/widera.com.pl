@@ -1,0 +1,20 @@
+{%- assign pubs = site.data.publications -%}
+<h2 id="{% if include.lang == 'en' %}start-here{% else %}na-poczatek{% endif %}">{% if include.lang == "en" %}Start here{% else %}Na początek{% endif %}</h2>
+<ul class="pub-list pub-list--top">
+{%- for i in (1..3) -%}{%- for p in pubs.papers -%}{%- if p.top == i -%}{% include publication.html p=p lang=include.lang show_year=true %}{%- endif -%}{%- endfor -%}{%- endfor -%}
+</ul>
+{% assign last_year = 0 %}
+{%- for p in pubs.papers -%}
+{%- if p.year != last_year -%}
+{%- unless forloop.first -%}</ul>{%- endunless -%}
+<h2 id="rok-{{ p.year }}">{{ p.year }}</h2>
+<ul class="pub-list">
+{%- assign last_year = p.year -%}
+{%- endif -%}
+{% include publication.html p=p lang=include.lang %}
+{%- endfor -%}
+</ul>
+<h2 id="{% if include.lang == 'en' %}books-and-other{% else %}ksiazki-i-inne{% endif %}">{% if include.lang == "en" %}Books and other{% else %}Książki i inne{% endif %}</h2>
+<ul class="pub-list">
+{%- for p in pubs.other -%}{% include publication.html p=p lang=include.lang %}{%- endfor -%}
+</ul>

@@ -37,3 +37,56 @@
     opacity: 0.75;
   }
 }
+
+/* Publications */
+.page__content .pub-list {
+  margin: 0 0 1.5em;
+  padding: 0;
+  list-style: none;
+}
+
+.pub {
+  margin-bottom: 1.1em;
+  line-height: 1.4;
+}
+
+.pub__meta,
+.pub__links {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.8em;
+}
+
+.pub__meta,
+.pub__gloss {
+  opacity: 0.8;
+}
+
+.pub__links a {
+  display: inline-block;
+  margin: 0.2em 0.5em 0 0;
+  padding: 0.15em 0.7em;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.pub-list--top .pub {
+  padding-inline-start: 0.9em;
+  border-inline-start: 3px solid $primary-color;
+}
+
+.all-articles {
+  text-align: center;
+}
+
+/* The list of years would fill a phone screen before the first entry */
+@media (max-width: 63.99em) {
+  .publications .sidebar__right {
+    display: none;
+  }
+}

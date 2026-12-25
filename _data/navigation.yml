@@ -1,19 +1,19 @@
 main:
-  - title: "Artykuły"
-    url: /posts/
-  - title: "Kategorie"
-    url: /categories/
-  - title: "Tagi"
-    url: /tags/
-  - title: "Pocoto"
-    url: /pocoto/
+  - title: "Projekt"
+    url: /blog/2021/12/02/projekt-retractor.html
+  - title: "Publikacje"
+    url: /blog/2020/10/18/publikacje.html
+  - title: "Atari"
+    url: /atari/
+  - title: "O mnie"
+    url: /o-mnie/
 
 main_en:
-  - title: "Articles"
-    url: /en/posts/
-  - title: "Categories"
-    url: /en/categories/
-  - title: "Tags"
-    url: /en/tags/
-  - title: "What for?"
-    url: /en/pocoto/
+  - title: "Project"
+    url: /en/blog/2021/12/02/projekt-retractor.html
+  - title: "Publications"
+    url: /en/blog/2020/10/18/publikacje.html
+  - title: "Atari"
+    url: /en/atari/
+  - title: "About"
+    url: /en/about/
