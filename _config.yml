@@ -46,6 +46,10 @@ social:
     - "https://www.instagram.com/mtwidera"
     - "https://demozoo.org/sceners/49672/"
 
+collections:
+  en_posts:
+    output: true
+
 include:
   - _pages
 
@@ -130,6 +134,32 @@ defaults:
     values:
       layout: single
       author_profile: true
+  # English version
+  - scope:
+      path: "_pages/en"
+      type: pages
+    values:
+      layout: single
+      locale: "en-US"
+      author: michal_en
+      author_profile: true
+  - scope:
+      path: "en"
+      type: pages
+    values:
+      locale: "en-US"
+      author: michal_en
+  - scope:
+      path: ""
+      type: en_posts
+    values:
+      layout: single
+      locale: "en-US"
+      date_format: "%B %-d, %Y"
+      author: michal_en
+      author_profile: true
+      read_time: true
+      share: true
 
 category_archive:
   type: liquid

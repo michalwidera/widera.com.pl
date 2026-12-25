@@ -7,3 +7,13 @@ main:
     url: /tags/
   - title: "Pocoto"
     url: /pocoto/
+
+main_en:
+  - title: "Articles"
+    url: /en/posts/
+  - title: "Categories"
+    url: /en/categories/
+  - title: "Tags"
+    url: /en/tags/
+  - title: "What for?"
+    url: /en/pocoto/

@@ -1,0 +1,18 @@
+{%- comment -%} Archive of English articles grouped by include.field ("tags" or "categories") {%- endcomment -%}
+{% assign names = site.en_posts | map: include.field | join: "," | split: "," | uniq | sort %}
+<ul class="taxonomy__index">
+  {% for name in names %}
+    {% assign docs = site.en_posts | where_exp: "d", "d[include.field] contains name" %}
+    <li><a href="#{{ name | slugify }}"><strong>{{ name }}</strong> <span class="taxonomy__count">{{ docs | size }}</span></a></li>
+  {% endfor %}
+</ul>
+{% for name in names %}
+  {% assign docs = site.en_posts | where_exp: "d", "d[include.field] contains name" | sort: "date" | reverse %}
+  <section id="{{ name | slugify }}" class="taxonomy__section">
+    <h2 class="archive__subtitle">{{ name }}</h2>
+    <div class="entries-list">
+      {% for post in docs %}{% include archive-single.html locale=page.locale type="list" %}{% endfor %}
+    </div>
+    <a href="#page-title" class="back-to-top">Back to Top &uarr;</a>
+  </section>
+{% endfor %}

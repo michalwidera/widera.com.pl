@@ -1,0 +1,19 @@
+{%- comment -%}
+Finds the counterpart of the current page in the other language.
+English pages live under /en/ + the Polish address. Sets: lang_alt_url, lang_alt_exact.
+{%- endcomment -%}
+{%- assign lang_url_head = page.url | slice: 0, 4 -%}
+{%- if lang_url_head == "/en/" -%}
+  {%- assign lang_alt_url = page.url | remove_first: "/en" -%}
+  {%- assign lang_alt_home = "/" -%}
+{%- else -%}
+  {%- assign lang_alt_url = page.url | prepend: "/en" -%}
+  {%- assign lang_alt_home = "/en/" -%}
+{%- endif -%}
+{%- assign lang_alt_docs = site.documents | where: "url", lang_alt_url -%}
+{%- assign lang_alt_pages = site.html_pages | where: "url", lang_alt_url -%}
+{%- assign lang_alt_exact = true -%}
+{%- if lang_alt_docs.size == 0 and lang_alt_pages.size == 0 -%}
+  {%- assign lang_alt_url = lang_alt_home -%}
+  {%- assign lang_alt_exact = false -%}
+{%- endif -%}

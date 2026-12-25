@@ -47,3 +47,9 @@ var store = [
       }{%- unless forloop.last and l -%},{%- endunless -%}
     {%- endfor -%}
   {%- endfor -%}]
+
+// Search only in the language of the current page (English lives under /en/)
+var storeIsEn = document.documentElement.lang.slice(0, 2) === "en";
+store = store.filter(function (doc) {
+  return (doc.url.indexOf("/en/") === 0) === storeIsEn;
+});
