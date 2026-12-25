@@ -29,7 +29,7 @@ Obecnie już nie posługuję się tym przezwiskiem.
 {: #pocoto}
 
 Tworzenie stron www nie jest moim podstawowym źródłem dochodu.
-To jedno z moich poboczych obszarów zainteresowań.
+To jedno z moich pobocznych obszarów zainteresowań.
 Poprzednia strona domowa stworzona została za pomocą systemu CMS o nazwie Joomla.
 W międzyczasie opanowałem WordPressa i postawiłem kilka stron za pomocą tego rozwiązania.
 Ciągłe aktualizacje i pilnowanie systemu przed kolejnymi próbami włamań, instalowanie systemów zabezpieczeń oraz konsekwencje odpowiedzialności prawnej z powodu włamania osoby trzeciej skłoniły mnie do podjęcia kroków związanych z minimalizacją ryzyka - usunąłem stronę.
