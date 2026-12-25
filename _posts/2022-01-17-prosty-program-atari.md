@@ -38,6 +38,10 @@ Przepisanie tego programu może być utrudnione.
 Tutaj przepisany program:
 
 ~~~
+0 REM Edytor duszkow - wersja 1.0
+1 REM Michal Widera, Adam Hetmanski
+2 REM (c) 1990, Bajtek
+3 REM
 100 DIM A$(22),SPRITE(8,22),DANE(22),BIN$(8):CLOSE #1:OPEN #1,4,0,"K:"
 110 POKE 106,PEEK(106)-8
 120 POKE 82,0:GRAPHICS 0:POKE 53248,0
@@ -54,7 +58,7 @@ Tutaj przepisany program:
 230 IF K=42 THEN X=X+1:IF X>8 THEN X=1
 240 IF K=43 THEN X=X-1:IF X<1 THEN X=8
 250 IF K=45 THEN Y=Y-1:IF Y<1 THEN Y=22
-260 IF K=61 THEN Y=Y+1:IF Y<1 THEN Y=1
+260 IF K=61 THEN Y=Y+1:IF Y>22 THEN Y=1
 270 POSITION X,Y:? CHR$(159);
 280 Z=PEEK(93):GET #1,K
 290 IF K=27 THEN GOSUB 340
