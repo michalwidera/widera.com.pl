@@ -84,7 +84,7 @@ whitelist:
 author:
   name   : "Michał Widera"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Strona domowa zawiera podstawowe informacje o mnie. Całe swoje zawodowe życie programuję. Żaden krewny czy znajomy nie zajmował się żużlem lub polityką. Poza synem, córką i żoną w Polsce nie mam dalszych krewnych z nazwiskiem Widera."
+  bio    : "Programista, autor RetractorDB. Nie jestem Michałem Widerą związanym z żużlem w Świętochłowicach, to zbieżność nazwisk. Nie zajmuję się też polityką."
   location: "Poland, PL"
   links:
     - label: "Strona"

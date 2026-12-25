@@ -2,7 +2,7 @@ michal_en:
   name   : "Michał Widera"
   home   : "/en/"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "This homepage holds some basic information about me. I have been programming my whole professional life. No relative or acquaintance of mine has been involved in speedway or politics. Apart from my son, daughter and wife, I have no other relatives named Widera in Poland."
+  bio    : "Programmer, author of RetractorDB. I am not the Michał Widera involved in motorcycle speedway in Świętochłowice, we just share a name. I am not involved in politics either."
   location: "Poland, PL"
   links:
     - label: "Website"
