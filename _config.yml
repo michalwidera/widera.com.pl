@@ -84,7 +84,7 @@ whitelist:
 author:
   name   : "Michał Widera"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Programista, autor RetractorDB. Nie jestem Michałem Widerą związanym z żużlem w Świętochłowicach, to zbieżność nazwisk. Nie zajmuję się też polityką."
+  bio    : "Programista, autor RetractorDB. Z Michałem Widerą związanym z żużlem w Świętochłowicach łączy mnie tylko nazwisko i imię. Nie jestem też spokrewniony z żadnym politykiem o nazwisku Widera."
   location: "Poland, PL"
   links:
     - label: "Strona"
