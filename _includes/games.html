@@ -1,0 +1,6 @@
+<ul class="pub-list">
+{%- for g in site.data.games -%}
+{%- if include.lang == "en" -%}{%- assign g_meta = g.meta_en -%}{%- assign g_text = g.text_en -%}{%- else -%}{%- assign g_meta = g.meta -%}{%- assign g_text = g.text -%}{%- endif -%}
+<li class="pub"><strong class="pub__title">{{ g.title }}</strong> <span class="pub__text">{{ g_text }}</span> <span class="pub__meta">{{ g_meta }}</span> <span class="pub__links">{% for l in g.links %}<a href="{{ l.url }}" aria-label="{{ l.label }}: {{ g.title }}">{{ l.label }}</a> {% endfor %}</span></li>
+{%- endfor -%}
+</ul>

@@ -39,7 +39,8 @@
 }
 
 /* Publications */
-.page__content .pub-list {
+.page__content .pub-list,
+.archive .pub-list {
   margin: 0 0 1.5em;
   padding: 0;
   list-style: none;
@@ -89,4 +90,13 @@
   .publications .sidebar__right {
     display: none;
   }
+}
+
+.pub__text {
+  display: block;
+  margin-top: 0.2em;
+}
+
+.archive > h2 {
+  margin-top: 1.5em;
 }

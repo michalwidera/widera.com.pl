@@ -5,7 +5,15 @@ author_profile: true
 permalink: /atari/
 ---
 
-<p>W zamierzchłych czasach, pod pseudonimem <a href="/o-mnie/#muro">Muro</a> (ムロ), tworzyłem oprogramowanie na 8-bitowy komputer Atari. Moje dema są opisane na <a href="https://demozoo.org/sceners/49672/">Demozoo</a>.</p>
+<p>W zamierzchłych czasach, pod pseudonimem <a href="/o-mnie/#muro">Muro</a> (ムロ), tworzyłem gry i dema na 8-bitowy komputer Atari, najczęściej razem z Tomaszem Liebichem. Ostatnia wspólna gra powstała już na Amigę i PC.</p>
+
+<h2 id="gry">Gry</h2>
+{% include games.html lang="pl" %}
+
+<h2 id="dema">Dema</h2>
+<p>Moje dema są opisane na <a href="https://demozoo.org/sceners/49672/">Demozoo</a>.</p>
+
+<h2 id="artykuly">Artykuły</h2>
 
 {% assign docs = site.posts | where_exp: "d", "d.tags contains 'atari'" | sort: "date" | reverse %}
 <div class="entries-list">

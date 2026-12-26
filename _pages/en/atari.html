@@ -5,7 +5,15 @@ author_profile: true
 permalink: /en/atari/
 ---
 
-<p>In the distant past, under the name <a href="/en/about/#muro">Muro</a> (ムロ), I wrote software for the 8-bit Atari computer. My demos are listed on <a href="https://demozoo.org/sceners/49672/">Demozoo</a>.</p>
+<p>In the distant past, under the name <a href="/en/about/#muro">Muro</a> (ムロ), I made games and demos for the 8-bit Atari computer, mostly together with Tomasz Liebich. Our last game was already for the Amiga and PC.</p>
+
+<h2 id="games">Games</h2>
+{% include games.html lang="en" %}
+
+<h2 id="demos">Demos</h2>
+<p>My demos are listed on <a href="https://demozoo.org/sceners/49672/">Demozoo</a>.</p>
+
+<h2 id="articles">Articles</h2>
 
 {% assign docs = site.en_posts | where_exp: "d", "d.tags contains 'atari'" | sort: "date" | reverse %}
 <div class="entries-list">
